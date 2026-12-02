@@ -2,7 +2,7 @@
 #
 #   ringspy run wood_eccentric.toml
 #
-# All the rings share one shape, scaled from the generation center (see README section 1.4). The cells,
+# All the rings share one shape, scaled from the generation center (see docs/documentation.md#growth-ring-shape). The cells,
 # the wall thickness and the ring labels follow the ring coordinate of that shape instead of the distance
 # to the center. Lengths in mm. Parameters left out take their default values (those of wood_cube.toml).
 
